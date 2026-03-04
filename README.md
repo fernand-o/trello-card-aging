@@ -1,6 +1,6 @@
 # Trello card aging
 Chrome extension for Trello
-https://chrome.google.com/webstore/detail/trello-card-aging/eldafhhjhnfgkhpnicalopgocdbehkgj
+https://chromewebstore.google.com/detail/trello-card-aging/eldafhhjhnfgkhpnicalopgocdbehkgj
 
 Provide some features related with the card age and activity.
 
